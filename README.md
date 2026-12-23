@@ -4,7 +4,7 @@
   <b>Full-stack developer &amp; systems builder</b><br>
   I build free, open-source tools that are secure, accessible and Hebrew/RTL-first —<br>
   from an AI-powered Linux desktop and self-hosted digital signage<br>
-  to anti reverse-engineering protection, a privacy-first dating platform, a WhatsApp support inbox, TV party games and a multilingual menu builder.
+  to anti reverse-engineering protection, a privacy-first dating platform, form-validation testing, TV party games and a multilingual menu builder.
 </p>
 
 <p align="center">
@@ -28,12 +28,12 @@
 <tr>
 <td width="50%" valign="top">
 
-### 🛡️ [Antirea](https://github.com/diamondrubinny/Antirea)
-Drop-in **anti reverse-engineering** toolkit: detect, deceive (honeypot) and disrupt analysis tools (incl. CDP/REA), a multi-language control panel with an AI advisor, and server-side execution that keeps proprietary logic off the client.
+### 🛡️ [Norea](https://github.com/diamondrubinny/Norea)
+Drop-in **anti reverse-engineering** toolkit: detect, deceive (honeypot) and disrupt analysis tools (incl. CDP/REA), a multi-language control panel with an AI advisor, and server-side execution that keeps proprietary logic off the client. <sub>(Antirea)</sub>
 
 ![Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-**[→ Get started](https://github.com/diamondrubinny/Antirea#readme)** · [norea.rubinny.net](https://norea.rubinny.net)
+**[→ Get started](https://github.com/diamondrubinny/Norea#readme)** · [norea.rubinny.net](https://norea.rubinny.net)
 
 </td>
 <td width="50%" valign="top">
@@ -82,12 +82,12 @@ Fixes text typed in the **wrong keyboard layout** — Hebrew, Russian &amp; Arab
 </td>
 <td width="50%" valign="top">
 
-### 💬 [Botwa](https://github.com/diamondrubinny/Botwa) <sub>🆕</sub>
-**Self-hosted WhatsApp chatbot server** and shared support inbox for teams — keep your conversations and customer data on your own server.
+### ✅ [FormFair](https://github.com/diamondrubinny/formfair) <sub>🆕</sub>
+Find out **which real people your form validation rejects**. Tests a regex, schema, function or HTML input against a worldwide corpus of valid names, phones, emails and postal codes — locally or in CI.
 
-![MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Self-hosted](https://img.shields.io/badge/Self--hosted-WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white)
+![MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-**[→ Explore](https://github.com/diamondrubinny/Botwa#readme)**
+**[→ Get started](https://github.com/diamondrubinny/formfair#readme)**
 
 </td>
 </tr>
@@ -157,12 +157,11 @@ Modular automation &amp; integration framework with CLI + GUI and an **AI Archit
 
 | Project | ⭐ Stars | Latest release | Last update |
 |---|:---:|---|---|
-| [🛡️ Antirea](https://github.com/diamondrubinny/Antirea) | 10 | — | 2026-11-10 |
+| [🛡️ Norea](https://github.com/diamondrubinny/Norea) | 10 | — | 2026-11-10 |
 | [🧠 D.Ai OS](https://github.com/diamondrubinny/D.Ai) | 0 | [v0.1.0-alpha](https://github.com/diamondrubinny/D.Ai/releases) | 2026-11-09 |
 | [📺 Rubinny Signage](https://github.com/diamondrubinny/rubinny-signage) | 0 | [v0.12.0](https://github.com/diamondrubinny/rubinny-signage/releases) | 2026-11-05 |
 | [💜 NexaHeart](https://github.com/diamondrubinny/NexaHeart) | 0 | [v0.1.0-alpha](https://github.com/diamondrubinny/NexaHeart/releases) | 2026-11-10 |
 | [⌨️ KeyFlip](https://github.com/diamondrubinny/keyflip) | 0 | [v0.1.0-preview.8](https://github.com/diamondrubinny/keyflip/releases) | 2026-11-10 |
-| [💬 Botwa](https://github.com/diamondrubinny/Botwa) | 0 | — | 2026-11-10 |
 | [🎮 Gameu](https://github.com/diamondrubinny/Gameu) | 0 | [v0.1.0](https://github.com/diamondrubinny/Gameu/releases) | 2026-11-01 |
 | [🍽️ MenuAI](https://github.com/diamondrubinny/menuai) | 1 | [v0.2.0](https://github.com/diamondrubinny/menuai/releases) | 2026-11-08 |
 | [🎃 SCARY](https://github.com/diamondrubinny/Scary) | 0 | [stable](https://github.com/diamondrubinny/Scary/releases) | 2026-11-09 |
@@ -213,12 +212,12 @@ Modular automation &amp; integration framework with CLI + GUI and an **AI Archit
 **שלום, אני דיימונד רוביני — מפתח Full-Stack ובונה מערכות.**
 אני בונה כלים חינמיים בקוד פתוח, מאובטחים, נגישים ומותאמים לעברית ול־RTL מהיסוד:
 
-- 🛡️ **Antirea** — הגנה מפני הנדסה לאחור ושכפול קוד
+- 🛡️ **Norea** (Antirea) — הגנה מפני הנדסה לאחור ושכפול קוד
 - 🧠 **D.Ai OS** — מערכת הפעלה לינוקס עם AI מקומי מובנה
 - 📺 **Rubinny Signage** — שילוט דיגיטלי בהתקנה עצמית
 - 💜 **NexaHeart** — פלטפורמת היכרויות בקוד פתוח
 - ⌨️ **KeyFlip** — תיקון טקסט שהוקלד בשפה הלא נכונה (עברית, רוסית וערבית)
-- 💬 **Botwa** — שרת צ'אטבוט לווטסאפ ותיבת פניות משותפת לצוותים, בהתקנה עצמית
+- ✅ **FormFair** — בודק אילו אנשים אמיתיים הטפסים שלכם דוחים בטעות
 - 🎮 **Gameu** — קונסולת משחקי מסיבה לטלוויזיה
 - 🍽️ **MenuAI** — בונה תפריטים רב־לשוני
 - 🎃 **SCARY** — לאנצ'ר אימה ל־Android TV

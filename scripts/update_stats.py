@@ -26,12 +26,12 @@ END = "<!-- STATS:END -->"
 
 # Repos shown in the table, in display order: (repo, label)
 FEATURED: list[tuple[str, str]] = [
-    ("Antirea", "🛡️ Antirea"),
+    ("Norea", "🛡️ Norea"),
     ("D.Ai", "🧠 D.Ai OS"),
     ("rubinny-signage", "📺 Rubinny Signage"),
     ("NexaHeart", "💜 NexaHeart"),
     ("keyflip", "⌨️ KeyFlip"),
-    ("Botwa", "💬 Botwa"),
+    ("formfair", "✅ FormFair"),
     ("Gameu", "🎮 Gameu"),
     ("menuai", "🍽️ MenuAI"),
     ("Scary", "🎃 SCARY"),
