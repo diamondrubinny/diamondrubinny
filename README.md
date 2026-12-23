@@ -153,21 +153,25 @@ Modular automation &amp; integration framework with CLI + GUI and an **AI Archit
 ## 📊 Live stats
 
 <!-- STATS:START -->
-**22** public repositories · **11** ⭐ total · **1** followers
+**24** public repositories · **81** ⭐ total · **1** followers
 
 | Project | ⭐ Stars | Latest release | Last update |
 |---|:---:|---|---|
-| [🛡️ Norea](https://github.com/diamondrubinny/Norea) | 10 | — | 2026-11-10 |
-| [🧠 D.Ai OS](https://github.com/diamondrubinny/D.Ai) | 0 | [v0.1.0-alpha](https://github.com/diamondrubinny/D.Ai/releases) | 2026-11-09 |
-| [📺 Rubinny Signage](https://github.com/diamondrubinny/rubinny-signage) | 0 | [v0.12.0](https://github.com/diamondrubinny/rubinny-signage/releases) | 2026-11-05 |
-| [💜 NexaHeart](https://github.com/diamondrubinny/NexaHeart) | 0 | [v0.1.0-alpha](https://github.com/diamondrubinny/NexaHeart/releases) | 2026-11-10 |
-| [⌨️ KeyFlip](https://github.com/diamondrubinny/keyflip) | 0 | [v0.1.0-preview.8](https://github.com/diamondrubinny/keyflip/releases) | 2026-11-10 |
-| [🎮 Gameu](https://github.com/diamondrubinny/Gameu) | 0 | [v0.1.0](https://github.com/diamondrubinny/Gameu/releases) | 2026-11-01 |
-| [🍽️ MenuAI](https://github.com/diamondrubinny/menuai) | 1 | [v0.2.0](https://github.com/diamondrubinny/menuai/releases) | 2026-11-08 |
-| [🎃 SCARY](https://github.com/diamondrubinny/Scary) | 0 | [stable](https://github.com/diamondrubinny/Scary/releases) | 2026-11-09 |
+| [🛡️ Norea](https://github.com/diamondrubinny/Norea) | 80 | [v0.2.0](https://github.com/diamondrubinny/Norea/releases/tag/v0.2.0) | 2026-11-29 |
+| [🧠 D.Ai OS](https://github.com/diamondrubinny/D.Ai) | 0 | [v0.1.0-alpha](https://github.com/diamondrubinny/D.Ai/releases/tag/v0.1.0-alpha) | 2026-11-09 |
+| [📺 Rubinny Signage](https://github.com/diamondrubinny/rubinny-signage) | 0 | [v0.12.0](https://github.com/diamondrubinny/rubinny-signage/releases/tag/v0.12.0) | 2026-12-17 |
+| [💜 NexaHeart](https://github.com/diamondrubinny/NexaHeart) | 0 | [v0.1.0-alpha](https://github.com/diamondrubinny/NexaHeart/releases/tag/v0.1.0-alpha) | 2026-12-22 |
+| [⌨️ KeyFlip](https://github.com/diamondrubinny/keyflip) | 0 | [v0.1.0-preview.8](https://github.com/diamondrubinny/keyflip/releases/tag/v0.1.0-preview.8) | 2026-12-14 |
+| [✅ FormFair](https://github.com/diamondrubinny/formfair) | 0 | — | 2026-11-28 |
+| [🎮 Gameu](https://github.com/diamondrubinny/Gameu) | 0 | [v0.1.0](https://github.com/diamondrubinny/Gameu/releases/tag/v0.1.0) | 2026-11-01 |
+| [🍽️ MenuAI](https://github.com/diamondrubinny/menuai) | 1 | [v0.2.0](https://github.com/diamondrubinny/menuai/releases/tag/v0.2.0) | 2026-11-08 |
+| [🎃 SCARY](https://github.com/diamondrubinny/Scary) | 0 | [stable](https://github.com/diamondrubinny/Scary/releases/tag/stable) | 2026-12-21 |
 | [🔌 The Integrator](https://github.com/diamondrubinny/TheIntegrator) | 0 | — | 2025-12-27 |
+| [⚡ PortZapper](https://github.com/diamondrubinny/PortZapper) | 0 | [Portzapper](https://github.com/diamondrubinny/PortZapper/releases/tag/Portzapper) | 2026-11-08 |
+| [🛡️ Devguard](https://github.com/diamondrubinny/Devguard) | 0 | [Datalakesecurity,Devguard,devops](https://github.com/diamondrubinny/Devguard/releases/tag/Datalakesecurity%2CDevguard%2Cdevops) | 2026-11-08 |
+| [🎬 The Horror Archive](https://github.com/diamondrubinny/The-Horror-Archive) | 0 | [Stermio](https://github.com/diamondrubinny/The-Horror-Archive/releases/tag/Stermio) | 2026-10-29 |
 
-<sub>Auto-updated daily by GitHub Actions · last run 2026-11-10 00:00 UTC</sub>
+<sub>Auto-updated daily by GitHub Actions · last run 2026-12-23 11:44 UTC</sub>
 <!-- STATS:END -->
 
 ## 🧰 Tech stack
