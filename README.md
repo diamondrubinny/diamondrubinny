@@ -153,7 +153,7 @@ Modular automation &amp; integration framework with CLI + GUI and an **AI Archit
 ## 📊 Live stats
 
 <!-- STATS:START -->
-**24** public repositories · **81** ⭐ total · **0** followers
+**25** public repositories · **81** ⭐ total · **0** followers
 
 | Project | ⭐ Stars | Latest release | Last update |
 |---|:---:|---|---|
@@ -165,13 +165,13 @@ Modular automation &amp; integration framework with CLI + GUI and an **AI Archit
 | [✅ FormFair](https://github.com/diamondrubinny/formfair) | 0 | — | 2026-11-28 |
 | [🎮 Gameu](https://github.com/diamondrubinny/Gameu) | 0 | [v0.1.0](https://github.com/diamondrubinny/Gameu/releases/tag/v0.1.0) | 2026-11-01 |
 | [🍽️ MenuAI](https://github.com/diamondrubinny/menuai) | 1 | [v0.2.0](https://github.com/diamondrubinny/menuai/releases/tag/v0.2.0) | 2026-11-08 |
-| [🎃 SCARY](https://github.com/diamondrubinny/Scary) | 0 | [stable](https://github.com/diamondrubinny/Scary/releases/tag/stable) | 2026-12-23 |
+| [🎃 SCARY](https://github.com/diamondrubinny/Scary) | 0 | [stable](https://github.com/diamondrubinny/Scary/releases/tag/stable) | 2026-12-25 |
 | [🔌 The Integrator](https://github.com/diamondrubinny/TheIntegrator) | 0 | — | 2025-12-27 |
 | [⚡ PortZapper](https://github.com/diamondrubinny/PortZapper) | 0 | [Portzapper](https://github.com/diamondrubinny/PortZapper/releases/tag/Portzapper) | 2026-11-08 |
 | [🛡️ Devguard](https://github.com/diamondrubinny/Devguard) | 0 | [Datalakesecurity,Devguard,devops](https://github.com/diamondrubinny/Devguard/releases/tag/Datalakesecurity%2CDevguard%2Cdevops) | 2026-11-08 |
 | [🎬 The Horror Archive](https://github.com/diamondrubinny/The-Horror-Archive) | 0 | [Stermio](https://github.com/diamondrubinny/The-Horror-Archive/releases/tag/Stermio) | 2026-10-29 |
 
-<sub>Auto-updated daily by GitHub Actions · last run 2026-12-24 11:37 UTC</sub>
+<sub>Auto-updated daily by GitHub Actions · last run 2026-12-26 11:02 UTC</sub>
 <!-- STATS:END -->
 
 ## 🧰 Tech stack
